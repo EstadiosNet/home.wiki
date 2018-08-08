@@ -16,7 +16,7 @@ Welcome to the home wiki!
 
 * Pinterest: https://br.pinterest.com/estadiosnet/
 
-* Linkedin: https://www.linkedin.com/in/ester-nascimento/
+* Linkedin: https://www.linkedin.com/in/emerson-nunnes/
 
 * Twitter: https://twitter.com/EstadiosN
 
